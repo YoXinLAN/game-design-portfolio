@@ -1,0 +1,21 @@
+# 打包产物与临时文件
+*.zip
+*.7z
+*.rar
+
+# 录屏原始文件（只提交压好的 gif / mp4）
+*.mp4
+*.mov
+*.avi
+!media/*.mp4
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office 临时文件
+~$*
+*.tmp
